@@ -1,0 +1,37 @@
+/*
+  Специально для светлой темы при наличии класса.
+  Здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
+:root.theme-light {
+  --bg-color: #fff1f7;
+  --bg-image: url(../images/cover-image-light.png);
+  --text-color: #353430;
+  --accent-color: #ff8dcb;
+  --title-color: #ffc2e6;
+  --title-decor-color: #353430;
+  --title-decor-bg: #ff8dcb;
+  --section-title-color: #353430;
+  --decorated-zone-color: #353430;
+  --button-color: #353430;
+  --button-hover-border: rgb(50 49 45 / 0.4);
+  --rec-visibility: hidden;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-color: #fff1f7;
+    --bg-image: url(../images/cover-image-light.png);
+    --text-color: #353430;
+    --accent-color: #ff8dcb;
+    --title-color: #ffc2e6;
+    --title-decor-color: #353430;
+    --title-decor-bg: #ff8dcb;
+    --section-title-color: #353430;
+    --decorated-zone-color: #353430;
+    --button-color: #353430;
+    --button-hover-border: rgb(50 49 45 / 0.4);
+    --rec-visibility: hidden;
+  }
+}
