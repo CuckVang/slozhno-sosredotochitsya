@@ -3,4 +3,4 @@
 Проектная работа по адаптивной вёрстке и реализации цветовых тем (светлая, тёмная, авто) для одностраничного сайта «Сложно сосредоточиться».
 
 ## Ссылка на репозиторий
-https://github.com/Ivanpython2006/slozhno-sosredotochitsya-ad
+https://github.com/CuckVang/slozhno-sosredotochitsya
